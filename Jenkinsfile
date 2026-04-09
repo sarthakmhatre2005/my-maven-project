@@ -7,7 +7,7 @@ tools {
     stages {  
         stage('Clone') {             
 steps {  
-                git 'https://github.com/your-username/maven-jenkins-demo.git'  
+                git 'https://github.com/sarthakmhatre2005/my-maven-project'
             }  
         }  
 
